@@ -1,0 +1,219 @@
+{
+  "seed": 2026,
+  "rooms": [
+    {
+      "name": "201",
+      "capacity": 24
+    },
+    {
+      "name": "202",
+      "capacity": 32
+    },
+    {
+      "name": "203",
+      "capacity": 40
+    },
+    {
+      "name": "204",
+      "capacity": 52
+    },
+    {
+      "name": "205",
+      "capacity": 64
+    },
+    {
+      "name": "206",
+      "capacity": 80
+    }
+  ],
+  "times": [
+    "Пн 09:00",
+    "Пн 10:40",
+    "Вт 09:00",
+    "Вт 10:40",
+    "Ср 09:00",
+    "Ср 10:40"
+  ],
+  "classes": [
+    {
+      "name": "Занятие 01",
+      "slot": 0,
+      "students": 52,
+      "preferred_room": 4
+    },
+    {
+      "name": "Занятие 02",
+      "slot": 0,
+      "students": 37,
+      "preferred_room": 4
+    },
+    {
+      "name": "Занятие 03",
+      "slot": 0,
+      "students": 24,
+      "preferred_room": 4
+    },
+    {
+      "name": "Занятие 04",
+      "slot": 0,
+      "students": 18,
+      "preferred_room": 5
+    },
+    {
+      "name": "Занятие 05",
+      "slot": 0,
+      "students": 46,
+      "preferred_room": 0
+    },
+    {
+      "name": "Занятие 06",
+      "slot": 1,
+      "students": 16,
+      "preferred_room": 3
+    },
+    {
+      "name": "Занятие 07",
+      "slot": 1,
+      "students": 58,
+      "preferred_room": 4
+    },
+    {
+      "name": "Занятие 08",
+      "slot": 1,
+      "students": 74,
+      "preferred_room": 2
+    },
+    {
+      "name": "Занятие 09",
+      "slot": 1,
+      "students": 42,
+      "preferred_room": 2
+    },
+    {
+      "name": "Занятие 10",
+      "slot": 1,
+      "students": 24,
+      "preferred_room": 1
+    },
+    {
+      "name": "Занятие 11",
+      "slot": 2,
+      "students": 15,
+      "preferred_room": 2
+    },
+    {
+      "name": "Занятие 12",
+      "slot": 2,
+      "students": 70,
+      "preferred_room": 5
+    },
+    {
+      "name": "Занятие 13",
+      "slot": 2,
+      "students": 52,
+      "preferred_room": 0
+    },
+    {
+      "name": "Занятие 14",
+      "slot": 2,
+      "students": 25,
+      "preferred_room": 2
+    },
+    {
+      "name": "Занятие 15",
+      "slot": 2,
+      "students": 45,
+      "preferred_room": 1
+    },
+    {
+      "name": "Занятие 16",
+      "slot": 3,
+      "students": 20,
+      "preferred_room": 3
+    },
+    {
+      "name": "Занятие 17",
+      "slot": 3,
+      "students": 18,
+      "preferred_room": 2
+    },
+    {
+      "name": "Занятие 18",
+      "slot": 3,
+      "students": 42,
+      "preferred_room": 5
+    },
+    {
+      "name": "Занятие 19",
+      "slot": 3,
+      "students": 61,
+      "preferred_room": 3
+    },
+    {
+      "name": "Занятие 20",
+      "slot": 3,
+      "students": 73,
+      "preferred_room": 2
+    },
+    {
+      "name": "Занятие 21",
+      "slot": 4,
+      "students": 66,
+      "preferred_room": 0
+    },
+    {
+      "name": "Занятие 22",
+      "slot": 4,
+      "students": 47,
+      "preferred_room": 2
+    },
+    {
+      "name": "Занятие 23",
+      "slot": 4,
+      "students": 17,
+      "preferred_room": 3
+    },
+    {
+      "name": "Занятие 24",
+      "slot": 4,
+      "students": 31,
+      "preferred_room": 2
+    },
+    {
+      "name": "Занятие 25",
+      "slot": 4,
+      "students": 25,
+      "preferred_room": 3
+    },
+    {
+      "name": "Занятие 26",
+      "slot": 5,
+      "students": 28,
+      "preferred_room": 2
+    },
+    {
+      "name": "Занятие 27",
+      "slot": 5,
+      "students": 60,
+      "preferred_room": 2
+    },
+    {
+      "name": "Занятие 28",
+      "slot": 5,
+      "students": 23,
+      "preferred_room": 2
+    },
+    {
+      "name": "Занятие 29",
+      "slot": 5,
+      "students": 62,
+      "preferred_room": 4
+    },
+    {
+      "name": "Занятие 30",
+      "slot": 5,
+      "students": 49,
+      "preferred_room": 3
+    }
+  ]
+}
