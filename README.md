@@ -78,4 +78,22 @@ python3 -m lab3.experiments
 - [Результаты экспериментов](lab3/results/RESULTS.md)
 - [Характерные решения](lab3/results/representatives.csv)
 
+## Лабораторная № 4
+
+Размещение пунктов обслуживания на дорожном графе. Ограничения бюджета,
+ёмкости и радиуса; одиночные и совместные отказы. Сравнение обычного
+и меметического ГА с одинаковым бюджетом, включая локальный поиск.
+
+```bash
+python3 -m lab4.experiments
+```
+
+По 30 запусков двух алгоритмов, результаты сохраняются в `lab4/results/`.
+
+- [Инструкция](lab4/README.md)
+- [Заявка на тему](lab4/PROPOSAL.md)
+- [Отчёт](lab4/REPORT.md)
+- [Результаты экспериментов](lab4/results/RESULTS.md)
+- [Сценарий демонстрации](lab4/DEMO.md)
+
 [Задание](https://docs.google.com/document/d/1yAlTbZGFGEu4ww2wHcwsvXlZOYQTkUbYLDp3l8Rfnko/mobilebasic)

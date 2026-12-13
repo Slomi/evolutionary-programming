@@ -1,0 +1,3 @@
+method,seed,score,worst,nominal,cost,evaluations,flow_calls,local_evaluations,generations,seconds,stress_worst,analysis_flow_calls,nodes,vector
+ga,0,340564,147,156,93,800,6400,0,20,1.3895698500000435,133,19,"4,9,21,24,28","[2, 3, 10, 12, 15]"
+memetic,0,305520,149,167,96,800,6400,260,14,1.31298550099973,130,19,"9,13,24,26,29","[3, 6, 12, 14, 16]"
