@@ -62,4 +62,20 @@ python3 -m lab2.experiments
 - [Результаты экспериментов](lab2/results/RESULTS.md)
 - [Лучшее расписание](lab2/results/schedule.csv)
 
+## Лабораторная № 3
+
+Размещение датчиков на графе. Три критерия: покрытие, стоимость
+и устойчивость к отказу одного датчика. Сравнение NSGA-II и взвешенной суммы.
+
+```bash
+python3 -m lab3.experiments
+```
+
+По 20 запусков четырёх методов, результаты сохраняются в `lab3/results/`.
+
+- [Инструкция](lab3/README.md)
+- [Отчёт](lab3/REPORT.md)
+- [Результаты экспериментов](lab3/results/RESULTS.md)
+- [Характерные решения](lab3/results/representatives.csv)
+
 [Задание](https://docs.google.com/document/d/1yAlTbZGFGEu4ww2wHcwsvXlZOYQTkUbYLDp3l8Rfnko/mobilebasic)

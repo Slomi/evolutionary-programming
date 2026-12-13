@@ -1,0 +1,47 @@
+{
+  "population": 80,
+  "budget": 4000,
+  "tournament_size": 2,
+  "crossover_probability": 0.9,
+  "mutation_probability": 0.08333333333333333,
+  "weights": {
+    "weighted_balanced": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "weighted_cost": [
+      0.2,
+      0.6,
+      0.2
+    ],
+    "weighted_reliability": [
+      0.15,
+      0.1,
+      0.75
+    ]
+  },
+  "representative_seed": 0,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ]
+}
