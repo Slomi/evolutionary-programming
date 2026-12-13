@@ -1,0 +1,17 @@
+{
+  "student": {"surname": "Субботин", "group": 507, "number": 26, "year": 2026},
+  "population": 100,
+  "budget": 30000,
+  "tournament_size": 3,
+  "elite": 2,
+  "crossover_probability": 0.9,
+  "blx_alpha": 0.5,
+  "mutation_probability": 0.125,
+  "lower": -10.0,
+  "upper": 10.0,
+  "configurations": [
+    {"name": "ga_sigma_001", "sigma_fraction": 0.01},
+    {"name": "ga_sigma_005", "sigma_fraction": 0.05}
+  ],
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+}
